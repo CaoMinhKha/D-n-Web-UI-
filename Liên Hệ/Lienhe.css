@@ -1,0 +1,181 @@
+* {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+}
+
+body{
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      background-color: #f4f4f9;
+      color: #333;
+      padding: 0;
+      margin: 0;
+}
+header {
+      background: #007bff;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+
+header h1 {
+      font-size: 24px;
+}
+
+nav {
+      background: #0056b3;
+      padding: 10px 0;
+      text-align: center;
+}
+
+nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 15px;
+      font-size: 16px;
+}
+
+nav a:hover {
+      text-decoration: underline;
+}
+nav {
+      background: #0056b3;
+      padding: 10px 0;
+      text-align: center;
+}
+body{
+    background:#f1f1f1;
+}
+.ok{
+      color: red;
+}
+.pro{
+      background: white;
+      border: 1px solid #ddd;
+      overflow: hidden;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      padding: 100px;
+      margin-left: 400px;
+      margin-right: 400px;
+}
+.l1{
+  text-align: center;
+}
+.pro{
+      text-align: center;
+}
+
+.anh1{
+      background: white;
+      border: 1px solid #ddd;
+      overflow: hidden;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      padding: 20px;
+      width: 60px;
+      margin: auto;
+      text-align: center;
+}
+.anh2{
+      background: white;
+      border: 1px solid #ddd;
+      overflow: hidden;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      padding: 20px;
+      width: 60px;
+      margin: auto;
+      text-align: center;
+}
+.anh3{
+      background: white;
+      border: 1px solid #ddd;
+      overflow: hidden;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      padding: 20px;
+      width: 60px;
+      margin: auto;
+      text-align: center;
+}
+.anh4{
+      background: white;
+      border: 1px solid #ddd;
+      overflow: hidden;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      padding: 20px;
+      width: 60px;
+      margin: auto;
+      text-align: center;
+}
+.anh5{
+      background: white;
+      border: 1px solid #ddd;
+      overflow: hidden;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      padding: 20px;
+      width: 60px;
+      margin: auto;
+      text-align: center;
+}
+.anh1,.anh2,.anh3,.anh4,.anh5{
+      display: inline-flex;
+      justify-content: space-between;
+}
+.anh6{
+ background: white;
+      border: 1px solid #ddd;
+      overflow: hidden;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      padding: 20px;
+      width: 60px;
+      margin: auto;
+      text-align: center;
+}
+.anh7{
+ background: white;
+      border: 1px solid #ddd;
+      overflow: hidden;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      padding: 20px;
+      width: 60px;
+      margin: auto;
+      text-align: center;
+}
+.anh8{
+ background: white;
+      border: 1px solid #ddd;
+      overflow: hidden;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      padding: 20px;
+      width: 60px;
+      margin: auto;
+      text-align: center;
+}
+.anh9{
+ background: white;
+      border: 1px solid #ddd;
+      overflow: hidden;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      padding: 20px;
+      width: 60px;
+      margin: auto;
+      text-align: center;
+}
+
+.anh6,.anh7,.anh8,.anh9{
+       display: inline-flex;
+      justify-content: space-between;
+}
+.hoa{
+      font-size: 20px;
+      color: red;
+}
+/* Ảnh riêng cho từng ô */
+.anh1 { background-image: url("anh1.png"); }
+.anh2 { background-image: url("anh2.png"); }
+.anh3 { background-image: url("anh3.png"); }
+.anh4 { background-image: url("anh4.png"); }
+.anh5 { background-image: url("anh5.png"); }
+.anh6 { background-image: url("anh6.png"); }
+.anh7 { background-image: url("anh7.png"); }
+.anh8 { background-image: url("anh8.png"); }
+.anh9 { background-image: url("anh9.png"); }
